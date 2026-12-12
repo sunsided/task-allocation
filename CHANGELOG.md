@@ -7,6 +7,12 @@ project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+## [0.2.1](https://github.com/sunsided/task-allocation/compare/v0.2.0...v0.2.1) - 2026-12-12
+
+### Dependencies
+
+- Bump the cargo-major group with 3 updates
+
 ## [0.2.0](https://github.com/sunsided/task-allocation/compare/v0.1.2...v0.2.0) - 2026-11-27
 
 ### Added
