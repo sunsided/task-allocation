@@ -7,6 +7,7 @@ rust-version = "1.85"
 authors = ["Markus Mayer <widemeadows@gmail.com>"]
 license = "MIT OR Apache-2.0"
 repository = "https://github.com/sunsided/task-allocation"
+homepage = "https://planningandsearch.rs/crates/task-allocation/"
 readme = "README.md"
 keywords = ["multi-agent", "task-allocation", "cbba", "auction", "robotics"]
 categories = ["algorithms", "science::robotics", "no-std"]
